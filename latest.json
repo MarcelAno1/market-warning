@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-03T21:41:05.117766+00:00",
-  "score": 31.0,
+  "generated_at": "2026-12-04T11:09:51.660013+00:00",
+  "score": 31.9,
   "level": "GELB",
   "components": {
     "Markttrend": {
-      "score": 47.4,
+      "score": 46.4,
       "weight": 0.45
     },
     "VIX": {
-      "score": 6.4,
+      "score": 10.3,
       "weight": 0.3
     },
     "Nachrichten": {
@@ -38,53 +38,53 @@
     {
       "name": "DAX",
       "ticker": "^GDAXI",
-      "close": 25812.68,
-      "return_20d_pct": -1.95,
+      "close": 25869.1,
+      "return_20d_pct": 0.19,
       "below_50d": false,
       "below_200d": false,
-      "score": 12.7
+      "score": 7.2
     },
     {
       "name": "Euro Stoxx 50",
       "ticker": "^STOXX50E",
-      "close": 6221.01,
-      "return_20d_pct": -0.17,
+      "close": 6214.8,
+      "return_20d_pct": 0.72,
       "below_50d": false,
       "below_200d": false,
-      "score": 8.1
+      "score": 5.9
     },
     {
       "name": "FTSE 100",
       "ticker": "^FTSE",
-      "close": 10926.52,
-      "return_20d_pct": 1.33,
+      "close": 10982.02,
+      "return_20d_pct": 2.89,
       "below_50d": false,
       "below_200d": false,
-      "score": 4.3
+      "score": 0.3
     },
     {
       "name": "Nikkei 225",
       "ticker": "^N225",
-      "close": 60632.73,
-      "return_20d_pct": -3.88,
+      "close": 59944.73,
+      "return_20d_pct": -1.86,
       "below_50d": true,
       "below_200d": true,
-      "score": 84.3
+      "score": 79.1
     },
     {
       "name": "Hang Seng",
       "ticker": "^HSI",
-      "close": 22663.35,
-      "return_20d_pct": -5.25,
+      "close": 22272.52,
+      "return_20d_pct": -9.02,
       "below_50d": true,
       "below_200d": true,
-      "score": 87.8
+      "score": 97.5
     }
   ],
   "vix": {
-    "value": 18.46,
-    "change_5_sessions_pct": -31.12,
-    "score": 6.4
+    "value": 20.55,
+    "change_5_sessions_pct": -13.69,
+    "score": 10.3
   },
   "news": [],
   "reasons": [
