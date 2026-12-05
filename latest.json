@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-04T11:09:51.660013+00:00",
-  "score": 31.9,
+  "generated_at": "2026-12-05T03:44:09.736433+00:00",
+  "score": 34.3,
   "level": "GELB",
   "components": {
     "Markttrend": {
-      "score": 46.4,
+      "score": 48.9,
       "weight": 0.45
     },
     "VIX": {
-      "score": 10.3,
+      "score": 12.4,
       "weight": 0.3
     },
     "Nachrichten": {
@@ -20,47 +20,47 @@
     {
       "name": "S&P 500",
       "ticker": "^GSPC",
-      "close": 7405.98,
-      "return_20d_pct": -3.68,
+      "close": 7297.07,
+      "return_20d_pct": -0.77,
       "below_50d": true,
-      "below_200d": false,
-      "score": 50.5
+      "below_200d": true,
+      "score": 76.3
     },
     {
       "name": "Nasdaq",
       "ticker": "^IXIC",
-      "close": 24773.02,
-      "return_20d_pct": -3.74,
+      "close": 24186.78,
+      "return_20d_pct": -0.53,
       "below_50d": true,
       "below_200d": true,
-      "score": 84.0
+      "score": 75.7
     },
     {
       "name": "DAX",
       "ticker": "^GDAXI",
-      "close": 25869.1,
-      "return_20d_pct": 0.19,
+      "close": 25917.05,
+      "return_20d_pct": 0.37,
       "below_50d": false,
       "below_200d": false,
-      "score": 7.2
+      "score": 6.7
     },
     {
       "name": "Euro Stoxx 50",
       "ticker": "^STOXX50E",
-      "close": 6214.8,
-      "return_20d_pct": 0.72,
+      "close": 6201.54,
+      "return_20d_pct": 0.5,
       "below_50d": false,
       "below_200d": false,
-      "score": 5.9
+      "score": 6.4
     },
     {
       "name": "FTSE 100",
       "ticker": "^FTSE",
-      "close": 10982.02,
-      "return_20d_pct": 2.89,
+      "close": 10976.3,
+      "return_20d_pct": 2.83,
       "below_50d": false,
       "below_200d": false,
-      "score": 0.3
+      "score": 0.4
     },
     {
       "name": "Nikkei 225",
@@ -82,9 +82,9 @@
     }
   ],
   "vix": {
-    "value": 20.55,
-    "change_5_sessions_pct": -13.69,
-    "score": 10.3
+    "value": 21.67,
+    "change_5_sessions_pct": -8.99,
+    "score": 12.4
   },
   "news": [],
   "reasons": [
