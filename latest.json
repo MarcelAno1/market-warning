@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-05T03:44:09.736433+00:00",
-  "score": 34.3,
+  "generated_at": "2026-12-08T07:48:44.505629+00:00",
+  "score": 38.1,
   "level": "GELB",
   "components": {
     "Markttrend": {
-      "score": 48.9,
+      "score": 50.5,
       "weight": 0.45
     },
     "VIX": {
-      "score": 12.4,
+      "score": 19.5,
       "weight": 0.3
     },
     "Nachrichten": {
@@ -20,75 +20,75 @@
     {
       "name": "S&P 500",
       "ticker": "^GSPC",
-      "close": 7297.07,
-      "return_20d_pct": -0.77,
+      "close": 7222.54,
+      "return_20d_pct": -2.09,
       "below_50d": true,
       "below_200d": true,
-      "score": 76.3
+      "score": 79.7
     },
     {
       "name": "Nasdaq",
       "ticker": "^IXIC",
-      "close": 24186.78,
-      "return_20d_pct": -0.53,
+      "close": 23826.04,
+      "return_20d_pct": -3.07,
       "below_50d": true,
       "below_200d": true,
-      "score": 75.7
+      "score": 82.2
     },
     {
       "name": "DAX",
       "ticker": "^GDAXI",
-      "close": 25917.05,
-      "return_20d_pct": 0.37,
+      "close": 25799.36,
+      "return_20d_pct": -1.78,
       "below_50d": false,
       "below_200d": false,
-      "score": 6.7
+      "score": 12.3
     },
     {
       "name": "Euro Stoxx 50",
       "ticker": "^STOXX50E",
-      "close": 6201.54,
-      "return_20d_pct": 0.5,
+      "close": 6188.39,
+      "return_20d_pct": -1.62,
       "below_50d": false,
       "below_200d": false,
-      "score": 6.4
+      "score": 11.9
     },
     {
       "name": "FTSE 100",
       "ticker": "^FTSE",
-      "close": 10976.3,
-      "return_20d_pct": 2.83,
+      "close": 10976.9,
+      "return_20d_pct": 1.8,
       "below_50d": false,
       "below_200d": false,
-      "score": 0.4
+      "score": 3.1
     },
     {
       "name": "Nikkei 225",
       "ticker": "^N225",
-      "close": 59944.73,
-      "return_20d_pct": -1.86,
+      "close": 60012.33,
+      "return_20d_pct": 2.1,
       "below_50d": true,
       "below_200d": true,
-      "score": 79.1
+      "score": 69.0
     },
     {
       "name": "Hang Seng",
       "ticker": "^HSI",
-      "close": 22272.52,
-      "return_20d_pct": -9.02,
+      "close": 22572.99,
+      "return_20d_pct": -8.08,
       "below_50d": true,
       "below_200d": true,
-      "score": 97.5
+      "score": 95.1
     }
   ],
   "vix": {
-    "value": 21.67,
-    "change_5_sessions_pct": -8.99,
-    "score": 12.4
+    "value": 23.26,
+    "change_5_sessions_pct": 5.92,
+    "score": 19.5
   },
   "news": [],
   "reasons": [
-    "Keine definierte Warnschwelle erreicht. Das schließt einen plötzlichen Rückgang nicht aus.",
+    "Mehrere Markttrend-Signale sind schwach.",
     "Daten fehlen für: Nachrichten"
   ],
   "data_errors": [],
