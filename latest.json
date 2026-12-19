@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-18T01:38:14.714752+00:00",
-  "score": 51.3,
-  "level": "ORANGE",
+  "generated_at": "2026-12-19T01:29:12.340614+00:00",
+  "score": 40.4,
+  "level": "GELB",
   "components": {
     "Markttrend": {
-      "score": 78.9,
+      "score": 64.5,
       "weight": 0.45
     },
     "VIX": {
-      "score": 10.0,
+      "score": 4.4,
       "weight": 0.3
     },
     "Nachrichten": {
@@ -20,71 +20,71 @@
     {
       "name": "S&P 500",
       "ticker": "^GSPC",
-      "close": 7196.6,
-      "return_20d_pct": -1.73,
+      "close": 7301.33,
+      "return_20d_pct": 1.75,
       "below_50d": true,
       "below_200d": true,
-      "score": 78.8
+      "score": 69.9
     },
     {
       "name": "Nasdaq",
       "ticker": "^IXIC",
-      "close": 24420.18,
-      "return_20d_pct": -0.04,
+      "close": 24888.18,
+      "return_20d_pct": 4.23,
       "below_50d": true,
       "below_200d": true,
-      "score": 74.5
+      "score": 66.7
     },
     {
       "name": "DAX",
       "ticker": "^GDAXI",
-      "close": 24823.37,
-      "return_20d_pct": -3.55,
+      "close": 25175.51,
+      "return_20d_pct": -1.13,
       "below_50d": true,
-      "below_200d": true,
-      "score": 83.5
+      "below_200d": false,
+      "score": 43.9
     },
     {
       "name": "Euro Stoxx 50",
       "ticker": "^STOXX50E",
-      "close": 5948.72,
-      "return_20d_pct": -3.34,
+      "close": 6051.28,
+      "return_20d_pct": -1.02,
       "below_50d": true,
       "below_200d": true,
-      "score": 82.9
+      "score": 77.0
     },
     {
       "name": "FTSE 100",
       "ticker": "^FTSE",
-      "close": 10496.6,
-      "return_20d_pct": -0.52,
+      "close": 10596.3,
+      "return_20d_pct": 1.37,
       "below_50d": true,
-      "below_200d": true,
-      "score": 75.7
+      "below_200d": false,
+      "score": 37.5
     },
     {
       "name": "Nikkei 225",
       "ticker": "^N225",
-      "close": 60577.67,
-      "return_20d_pct": 2.63,
+      "close": 59765.96,
+      "return_20d_pct": 1.26,
       "below_50d": true,
       "below_200d": true,
-      "score": 67.6
+      "score": 71.1
     },
     {
       "name": "Hang Seng",
       "ticker": "^HSI",
-      "close": 21956.81,
-      "return_20d_pct": -5.74,
+      "close": 21872.67,
+      "return_20d_pct": -4.24,
       "below_50d": true,
       "below_200d": true,
-      "score": 89.1
+      "score": 85.2
     }
   ],
   "vix": {
-    "value": 20.38,
-    "change_5_sessions_pct": -22.3,
-    "score": 10.0
+    "value": 17.39,
+    "change_5_sessions_pct": -25.2,
+    "score": 4.4
   },
   "news": [],
   "reasons": [
@@ -92,7 +92,7 @@
     "Daten fehlen für: Nachrichten"
   ],
   "data_errors": [],
-  "news_error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22stock+market%22+OR+recession+OR+%22bank+crisis%22+OR+%22financial+crisis%22+OR+inflation+OR+tariffs+OR",
+  "news_error": "Expecting value: line 1 column 1 (char 0)",
   "missing_components": [
     "Nachrichten"
   ],
