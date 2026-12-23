@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-22T03:25:46.570228+00:00",
-  "score": 19.9,
-  "level": "GRUEN",
+  "generated_at": "2026-12-23T02:41:29.571094+00:00",
+  "score": 26.0,
+  "level": "GELB",
   "components": {
     "Markttrend": {
-      "score": 30.7,
+      "score": 40.4,
       "weight": 0.45
     },
     "VIX": {
-      "score": 3.7,
+      "score": 4.4,
       "weight": 0.3
     },
     "Nachrichten": {
@@ -20,20 +20,20 @@
     {
       "name": "S&P 500",
       "ticker": "^GSPC",
-      "close": 7349.16,
-      "return_20d_pct": 6.35,
+      "close": 7318.07,
+      "return_20d_pct": 1.12,
       "below_50d": true,
       "below_200d": true,
-      "score": 66.7
+      "score": 71.5
     },
     {
       "name": "Nasdaq",
       "ticker": "^IXIC",
-      "close": 25017.28,
-      "return_20d_pct": 10.61,
-      "below_50d": false,
+      "close": 24745.98,
+      "return_20d_pct": 2.72,
+      "below_50d": true,
       "below_200d": true,
-      "score": 33.3
+      "score": 67.4
     },
     {
       "name": "DAX",
@@ -65,26 +65,26 @@
     {
       "name": "Nikkei 225",
       "ticker": "^N225",
-      "close": 61489.32,
-      "return_20d_pct": 4.85,
-      "below_50d": false,
+      "close": 60361.61,
+      "return_20d_pct": 2.93,
+      "below_50d": true,
       "below_200d": true,
-      "score": 33.3
+      "score": 66.9
     },
     {
       "name": "Hang Seng",
       "ticker": "^HSI",
-      "close": 22280.27,
-      "return_20d_pct": 0.27,
+      "close": 22723.87,
+      "return_20d_pct": 2.27,
       "below_50d": true,
       "below_200d": true,
-      "score": 73.7
+      "score": 68.5
     }
   ],
   "vix": {
-    "value": 17.0,
-    "change_5_sessions_pct": -30.92,
-    "score": 3.7
+    "value": 17.35,
+    "change_5_sessions_pct": -31.69,
+    "score": 4.4
   },
   "news": [],
   "reasons": [
