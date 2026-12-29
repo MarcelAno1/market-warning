@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-26T02:29:41.930413+00:00",
-  "score": 14.5,
+  "generated_at": "2026-12-29T04:19:05.300564+00:00",
+  "score": 16.4,
   "level": "GRUEN",
   "components": {
     "Markttrend": {
-      "score": 24.1,
+      "score": 26.9,
       "weight": 0.45
     },
     "VIX": {
-      "score": 0.0,
+      "score": 0.8,
       "weight": 0.3
     },
     "Nachrichten": {
@@ -20,17 +20,17 @@
     {
       "name": "S&P 500",
       "ticker": "^GSPC",
-      "close": 7430.93,
-      "return_20d_pct": 3.45,
+      "close": 7418.97,
+      "return_20d_pct": 1.66,
       "below_50d": false,
       "below_200d": false,
-      "score": 0.0
+      "score": 3.4
     },
     {
       "name": "Nasdaq",
       "ticker": "^IXIC",
-      "close": 25187.15,
-      "return_20d_pct": 6.79,
+      "close": 25090.63,
+      "return_20d_pct": 3.98,
       "below_50d": false,
       "below_200d": true,
       "score": 33.3
@@ -38,8 +38,8 @@
     {
       "name": "DAX",
       "ticker": "^GDAXI",
-      "close": 26305.62,
-      "return_20d_pct": 6.49,
+      "close": 26454.58,
+      "return_20d_pct": 4.91,
       "below_50d": false,
       "below_200d": false,
       "score": 0.0
@@ -47,8 +47,8 @@
     {
       "name": "Euro Stoxx 50",
       "ticker": "^STOXX50E",
-      "close": 6257.19,
-      "return_20d_pct": 4.03,
+      "close": 6290.64,
+      "return_20d_pct": 4.59,
       "below_50d": false,
       "below_200d": false,
       "score": 0.0
@@ -65,26 +65,26 @@
     {
       "name": "Nikkei 225",
       "ticker": "^N225",
-      "close": 60615.39,
-      "return_20d_pct": 5.42,
+      "close": 60511.02,
+      "return_20d_pct": 0.26,
       "below_50d": true,
       "below_200d": true,
-      "score": 66.7
+      "score": 73.7
     },
     {
       "name": "Hang Seng",
       "ticker": "^HSI",
-      "close": 22697.41,
-      "return_20d_pct": 2.12,
+      "close": 22602.24,
+      "return_20d_pct": -1.31,
       "below_50d": true,
       "below_200d": true,
-      "score": 68.9
+      "score": 77.7
     }
   ],
   "vix": {
-    "value": 14.82,
-    "change_5_sessions_pct": -27.28,
-    "score": 0.0
+    "value": 15.43,
+    "change_5_sessions_pct": -11.27,
+    "score": 0.8
   },
   "news": [],
   "reasons": [
