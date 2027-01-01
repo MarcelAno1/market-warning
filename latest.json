@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-31T02:53:24.942435+00:00",
-  "score": 24.3,
-  "level": "GRUEN",
+  "generated_at": "2027-01-01T03:00:04.810210+00:00",
+  "score": 28.9,
+  "level": "GELB",
   "components": {
     "Markttrend": {
-      "score": 38.2,
+      "score": 38.9,
       "weight": 0.45
     },
     "VIX": {
-      "score": 3.4,
+      "score": 14.0,
       "weight": 0.3
     },
     "Nachrichten": {
@@ -20,20 +20,20 @@
     {
       "name": "S&P 500",
       "ticker": "^GSPC",
-      "close": 7331.44,
-      "return_20d_pct": -0.98,
+      "close": 7265.61,
+      "return_20d_pct": -1.83,
       "below_50d": true,
       "below_200d": true,
-      "score": 76.9
+      "score": 79.1
     },
     {
       "name": "Nasdaq",
       "ticker": "^IXIC",
-      "close": 24729.82,
-      "return_20d_pct": -0.28,
+      "close": 24493.17,
+      "return_20d_pct": -0.79,
       "below_50d": true,
       "below_200d": true,
-      "score": 75.1
+      "score": 76.4
     },
     {
       "name": "DAX",
@@ -47,20 +47,20 @@
     {
       "name": "Euro Stoxx 50",
       "ticker": "^STOXX50E",
-      "close": 6311.32,
-      "return_20d_pct": 3.6,
+      "close": 6300.81,
+      "return_20d_pct": 2.66,
       "below_50d": false,
       "below_200d": false,
-      "score": 0.0
+      "score": 0.9
     },
     {
       "name": "FTSE 100",
       "ticker": "^FTSE",
-      "close": 10948.6,
-      "return_20d_pct": 2.37,
+      "close": 10960.3,
+      "return_20d_pct": 1.62,
       "below_50d": false,
       "below_200d": false,
-      "score": 1.6
+      "score": 3.5
     },
     {
       "name": "Nikkei 225",
@@ -74,17 +74,17 @@
     {
       "name": "Hang Seng",
       "ticker": "^HSI",
-      "close": 22636.45,
-      "return_20d_pct": -0.12,
+      "close": 22773.48,
+      "return_20d_pct": 0.49,
       "below_50d": true,
       "below_200d": true,
-      "score": 74.7
+      "score": 73.1
     }
   ],
   "vix": {
-    "value": 16.82,
-    "change_5_sessions_pct": -3.05,
-    "score": 3.4
+    "value": 17.69,
+    "change_5_sessions_pct": 12.82,
+    "score": 14.0
   },
   "news": [],
   "reasons": [
