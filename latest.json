@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T03:00:04.810210+00:00",
+  "generated_at": "2027-01-02T02:48:10.340390+00:00",
   "score": 28.9,
   "level": "GELB",
   "components": {
@@ -92,7 +92,7 @@
     "Daten fehlen für: Nachrichten"
   ],
   "data_errors": [],
-  "news_error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22stock+market%22+OR+recession+OR+%22bank+crisis%22+OR+%22financial+crisis%22+OR+inflation+OR+tariffs+OR",
+  "news_error": "Expecting value: line 1 column 1 (char 0)",
   "missing_components": [
     "Nachrichten"
   ],
